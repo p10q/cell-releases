@@ -1,5 +1,22 @@
 # Cell changelog
 
+## 4.2.10 - 2026-12-26 21:19 PST (Pacific)
+
+### Workspaces & terminals
+
+- Scroll browser terminal history with a mouse wheel or trackpad and return to the latest output from the terminal menu.
+- Use browser terminal actions to copy, paste, split, reconnect, or close a pane.
+- See terminal and agent activity summaries in the browser workspace navigator.
+
+### Interface & accessibility
+
+- Keep browser terminal and agent launch buttons available during routine refreshes.
+- Keep the browser dock layout stable from the first paint, including on phones and tablets.
+
+### Performance & reliability
+
+- Preserve compatibility with existing terminal sessions when scrolling or changing the viewport.
+
 ## 4.2.9 - 2026-12-26 12:54 PST (Pacific)
 
 ### Workspaces & terminals
