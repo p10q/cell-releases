@@ -1,5 +1,25 @@
 # Cell changelog
 
+## 4.2.9 - 2026-12-26 12:54 PST (Pacific)
+
+### Workspaces & terminals
+
+- Launch browser terminals and agents directly with remembered host defaults, while keeping custom launch options available.
+- Refresh completed session states when listing sessions so finished work no longer appears to be running.
+
+### Fleet & remote access
+
+- Recover completed managed workspace preparations after an interrupted receipt update without repeating the preparation.
+
+### Interface & accessibility
+
+- Load saved preferences when restoring browser Settings.
+- Keep browser launch menus and workspace controls consistent across dock layouts.
+
+### Performance & reliability
+
+- Show startup progress while preparing the desktop workspace and defer navigator construction until its canvas is attached.
+
 ## 4.2.8 - 2026-12-26 07:06 PST (Pacific)
 
 ### Workspaces & terminals
