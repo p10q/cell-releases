@@ -1,5 +1,40 @@
 # Cell changelog
 
+## 4.2.11 - 2026-12-27 19:12 PST (Pacific)
+
+### Workspaces & terminals
+
+- Open a browser terminal in the selected workspace when its enrolled worker has prepared it.
+- Preview a workspace's published terminal split layout in the browser navigator.
+- Restore terminal splits and active sessions after browser refreshes and server software updates.
+
+### Fleet & remote access
+
+- Remove inactive remote workspaces from this Mac when remote closure cannot be confirmed, with a local backup while preserving files, Git worktrees, attached terminals, and conversation history.
+- Show a pending worker update when server software is updated while remote sessions are still active.
+- Restore Linux credential storage recovery after interrupted updates.
+
+### History & search
+
+- Search retained terminal-session titles and inspect current session details on supporting workers from the browser.
+- Search Tasks and reveal their workspace artifacts in the browser.
+- Search artifacts within the selected workspace and clear stale results when switching workspaces.
+
+### Notes & files
+
+- Open supported text and PNG Notes attachments in the browser Document Viewer.
+- Find text in Document Viewer and move through highlighted matches.
+- Keep Knowledge collections available when their reply arrives after the current Notes directory finishes loading.
+- Open supported files from prepared Linux workspaces in Document Viewer.
+
+### Tools & integrations
+
+- Explain when the selected Linux server cannot report a native plugin inventory in the browser.
+
+### Performance & reliability
+
+- View Linux network receive and send counters in the browser Resource Monitor.
+
 ## 4.2.10 - 2026-12-26 21:19 PST (Pacific)
 
 ### Workspaces & terminals
