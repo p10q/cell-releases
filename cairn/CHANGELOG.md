@@ -1,5 +1,56 @@
 # Cell changelog
 
+## 4.3.0 - 2026-12-30 10:21 PST (Pacific)
+
+### Workspaces & terminals
+
+- Keep terminal input focused when opening its menu, and open file links to this Mac using local host aliases.
+- Open saved workspace layouts from the browser’s workspace catalog.
+- Resize browser terminal splits with an accessible divider, and show clipboard permission refusals beside the terminal.
+- Open terminal creation forms directly from command search in the web client.
+
+### Agents & automation
+
+- Open Goals in a desktop pane to manage runs on an enrolled Linux Agent Server and inspect local completion evidence.
+- View completed-goal evidence from the View menu and save it as an HTML graph.
+- Start new goal drafts with editable defaults and settle cancelled launches before admitting another run.
+- Review pending agent approval requests in the web client’s Needs Me panel.
+
+### Fleet & remote access
+
+- Explain incompatible browser RPC versions while preserving saved commands.
+- Improve companion connection, authorization removal, and session shutdown before server reinstallation.
+- Honor the selected existing Codex provider when setting up a remote agent.
+
+### History & search
+
+- Sort session history by workspace, session, tokens, duration, or time, including search results.
+- Release temporary objects promptly while indexing history identifiers.
+
+### Notes & files
+
+- Preserve Markdown format and list order when reconciling Knowledge notes, and recognize completed replies from current Pi runtimes.
+- Restore Knowledge search from retained notes when its search index is missing.
+
+### Tools & integrations
+
+- Make packaged web plugin definitions available to standalone Linux servers and their browser Library.
+- Share the Web Clock’s 12-hour or 24-hour display preference across clients of the same installation.
+
+### Interface & accessibility
+
+- Try Cell for macOS free for seven days, then activate a $99.99 USD one-time license from the new Cell Gumroad product.
+- Request $19.99 USD education pricing from a verified .edu email address. Existing one-time Cairn licenses remain valid.
+- Give existing free users the full seven-day trial when they first open this licensed release. Keep the license entry form intact while checking access.
+
+### Performance & reliability
+
+- Bound filesystem sampling on Agent Servers.
+- Preserve Knowledge recovery snapshots and handle embedded font data safely.
+- Release unused terminal search buffers when saved history becomes empty.
+- Keep saved Agent Server data readable when startup maintenance cannot write, while holding further changes until recovery.
+- Recheck deferred Agent Server diagnoses when their scheduled time arrives.
+
 ## 4.2.11 - 2026-12-27 19:12 PST (Pacific)
 
 ### Workspaces & terminals
