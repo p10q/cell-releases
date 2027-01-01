@@ -1,5 +1,47 @@
 # Cell changelog
 
+## 4.3.2 - 2027-01-01 07:28 PST (Pacific)
+
+### Workspaces & terminals
+
+- Keep terminal reading panes and dedicated Dock surfaces open during background refreshes, and preserve finished output when closing and reopening the reader.
+- Keep Stop available while passive status updates arrive without changing saved Dock layouts.
+
+### Agents & automation
+
+- Create and review Tool Builder briefs from the web client before starting their managed workflows.
+- Keep Supervisor selection and paged session history attached to their selected host and session.
+
+### Fleet & remote access
+
+- Transfer files through the Linux Browser's designated folders and use its clipboard controls.
+- Open host addresses directly in the Linux Browser, scroll at the pointer, and refresh each Browser pane independently.
+- Explain Browser setup blockers while preserving sessions that are already ready.
+- Preserve retained server-reset receipts throughout review and recovery.
+- Complete Linux reset cleanup after saving service changes durably.
+
+### Notes & files
+
+- Download workspace documents explicitly and open relative Markdown links within the verified workspace.
+- Preserve Notes attachments during verified refreshes and display local Markdown links inline with the surrounding text.
+
+### Tools & integrations
+
+- Create, save, preview, and review deletion of Music projects from the web client.
+- Sort Resource Monitor process tables and filter the sampled processes shown.
+- Keep Clock recovery attached to the host that owns its settings.
+
+### Interface & accessibility
+
+- Create, edit, and apply custom appearance profiles in the web Theme Studio.
+- Restore saved appearance before opening Settings and keep Music deletion actions readable in narrow panes.
+
+### Performance & reliability
+
+- Restore pixels reliably when undoing edits in large drawings.
+- Keep Linux Browser controls stable while preview frames update.
+- Reuse verified native build artifacts and keep cached Swift dependencies usable after moving a checkout.
+
 ## 4.3.1 - 2026-12-31 08:47 PST (Pacific)
 
 ### Workspaces & terminals
