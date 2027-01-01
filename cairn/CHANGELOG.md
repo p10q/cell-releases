@@ -1,5 +1,51 @@
 # Cell changelog
 
+## 4.3.1 - 2026-12-31 08:47 PST (Pacific)
+
+### Workspaces & terminals
+
+- Create managed workspaces from available repositories in the web Navigator, then continue workspace tasks after preparation finishes.
+- Open observed host sessions across catalog pages and manage workspace panes from Window Management in the web client.
+- Preserve the selected finished terminal’s output and stop requesting history when its final page is reached.
+
+### Agents & automation
+
+- Let general goals create their own Git repositories, and recover saved goals using their managed repository identities.
+- View Agent Overview from Linux host sessions and connect Supervisor to the selected runtime host.
+- Read the Linux control journal in Audit Log and edit browser journey actions in the web client.
+- Refresh Library definitions after confirmed saves and continue Board publication after creating a collection.
+
+### Fleet & remote access
+
+- Browse persistent Linux desktop sessions from the web Browser, with page zoom, scrolling, typing, and host-scoped input control.
+- Resume stopped Browser workstations, recover saved desktops, and reopen the contained browser after its last window closes.
+- Keep Browser typing intact while previews update and refresh displayed frames without repainting unrelated panes.
+- Renew browser connection credentials after authorization changes and keep Board recovery attached to its original server.
+- Review completed server resets before cleaning residual data, while preserving ownership and recovery checks.
+
+### Notes & files
+
+- Explore prepared Linux workspaces with Directory Treemap and retain its snapshot while connection health updates.
+- Preview and export the current Notes draft as Markdown, and open prepared workspace Markdown in the web client.
+- Refresh Notes and Memory lists after confirmed saves while preserving the current search and newer drafts.
+- Explain unverified workspace file responses instead of leaving the file viewer loading indefinitely.
+
+### Tools & integrations
+
+- Show Linux process activity, worker capacity, resource summaries, and host-specific trends in Resource Monitor.
+- Describe the panels available on each connected host consistently in the plugin Library.
+
+### Interface & accessibility
+
+- Keep dock details and plugin actions readable on narrow screens, and fit Music Studio controls within narrow panes.
+- Preserve the message being read when resizing a chat reply thread.
+
+### Performance & reliability
+
+- Improve Browser preview responsiveness and support large image updates within verified transport limits.
+- Preserve Browser ownership during storage recovery and validate saved desktop recovery before removing failed predecessors.
+- Keep automated native checks in owned background fixtures and improve pinned dependency preparation for app and helper builds.
+
 ## 4.3.0 - 2026-12-30 10:21 PST (Pacific)
 
 ### Workspaces & terminals

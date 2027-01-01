@@ -3,14 +3,14 @@
     <channel>
         <title>Cell</title>
         <item>
-            <title>4.3.0</title>
-            <pubDate>Wed, 30 Dec 2026 12:55:12 -0800</pubDate>
+            <title>4.3.1</title>
+            <pubDate>Thu, 31 Dec 2026 16:18:55 -0800</pubDate>
             <link>https://p10q.com/#cell</link>
-            <sparkle:version>161</sparkle:version>
-            <sparkle:shortVersionString>4.3.0</sparkle:shortVersionString>
+            <sparkle:version>162</sparkle:version>
+            <sparkle:shortVersionString>4.3.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://updates.p10q.com/48bdc09aba22edc735b58965eceb5341c9dff9a067999d55d0956e92e53c1a3e/Cell-4.3.0.dmg" length="432515428" type="application/octet-stream" sparkle:edSignature="IlYnNcQKFvaDaF7fKd8nnZoznjQeBBf1SyFOVAnJlaKmWYfrEu6Xo9uG0HDZa966yzXXMsqRVwezmRXKcLr0BA=="/>
+            <enclosure url="https://updates.p10q.com/48bdc09aba22edc735b58965eceb5341c9dff9a067999d55d0956e92e53c1a3e/Cell-4.3.1.dmg" length="433937099" type="application/octet-stream" sparkle:edSignature="x7d/O0VvLEi+Vw3rkDbf37LwzDUHu+LwORc8zNIV1FDag9BgDPG+ZLc/K611DTpfDkmmGnukMEiM4J6EIHcvDQ=="/>
         </item>
     </channel>
 </rss>
